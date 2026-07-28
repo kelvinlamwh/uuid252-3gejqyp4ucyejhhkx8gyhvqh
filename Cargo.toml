@@ -1,0 +1,36 @@
+[package]
+name = "uuid252"
+authors = ["kelvinlamwh"]
+# version = "0.0.0-alpha.1"
+edition = "2024"
+
+autolib = false
+autobins = false
+autotests = false
+
+[lib]
+path = "src/lib/mod.rs"
+
+[[bin]]
+name = "uuid252"
+path = "src/bin/main.rs"
+
+[dependencies.uuid]
+version = "1"
+features = ["v7", "js"]
+
+# For cli and input parsing
+[dependencies.clap]
+version = "4"
+features = ["derive", "cargo"]
+
+[dependencies]
+chrono = "0"
+dateparser = "0"
+
+# For console logging
+color-eyre = "0"
+eyre = "0"
+
+# For date parsing
+nom = "8"
